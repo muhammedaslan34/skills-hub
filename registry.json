@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "name": "muhammedaslan34/skills-hub registry",
+  "generatedAt": "2026-12-07T15:34:47.845Z",
+  "skills": [
+    {
+      "id": "clean-architecture",
+      "name": "Clean Architecture",
+      "description": "Design, scaffold, review and incrementally refactor feature-first software using Clean Architecture, Common Closure Principle (CCP), SOLID, DDD boundaries and modular monoliths. Use for folder structure, module ownership, use cases, dependency inversion, circular dependencies, architecture audits, monolith design and evidence-based microservice extraction.",
+      "category": "Architecture",
+      "tags": [],
+      "version": "1.0.0",
+      "repo": "muhammedaslan34/skills-hub",
+      "path": "skills/clean-architecture",
+      "commit": "319f9b87743f630ba101645882c0b9c829cca943",
+      "integrity": "sha256-ce3aaa0a5f8a264833ee549a8eb23121ea6d33de203d45887380efb9413cf985",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 2629,
+          "sha256": "228e79c4b22903969f2da2328174237ee1d2eb1aa9b99692d6fbbcdc6fbb188f"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 7540,
+          "sha256": "d6d75ba858203ddecfff9d132473c58de463623309f37673233be4588bfa29e7"
+        },
+        {
+          "path": "references/folder-structures.md",
+          "size": 4251,
+          "sha256": "33f22dc81c6cac6307bb723df855289328369855635735f9222b12a2d18de7f9"
+        },
+        {
+          "path": "references/module-boundaries.md",
+          "size": 2892,
+          "sha256": "935c13c912777b5577cd34b532c6ee24741145ceefcab77f7ec0e596e42cfbbe"
+        },
+        {
+          "path": "references/monolith-and-microservices.md",
+          "size": 3752,
+          "sha256": "cc39ed0feccd5aabd0a54e841bc60d60dcafa912988437bed070de1c07ffecc0"
+        },
+        {
+          "path": "references/refactoring-and-validation.md",
+          "size": 3440,
+          "sha256": "e8d70379d575e37a58e1284326072b63d5c7911238931cfedfd2742278b38aa7"
+        }
+      ],
+      "agents": [
+        "claude",
+        "codex"
+      ],
+      "license": null,
+      "author": null,
+      "homepage": "https://github.com/muhammedaslan34/skills-hub/tree/319f9b87743f630ba101645882c0b9c829cca943/skills/clean-architecture"
+    },
+    {
+      "id": "database-optimization",
+      "name": "Database Optimization",
+      "description": "Detect, prevent, diagnose and optimize database query performance, including N+1, over-fetching, missing indexes, inefficient pagination, bulk operations, execution plans, locking and connection pooling. Use when writing, reviewing or auditing database-backed code, ORM queries, schemas, migrations, APIs, reports or slow jobs.",
+      "category": "Database",
+      "tags": [],
+      "version": "1.0.0",
+      "repo": "muhammedaslan34/skills-hub",
+      "path": "skills/database-optimization",
+      "commit": "319f9b87743f630ba101645882c0b9c829cca943",
+      "integrity": "sha256-dc27b61c7213defdeb6f36b79f122ad567fc579e2dd0b3c17bf6ab795d970b0f",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 4446,
+          "sha256": "2e4bc7111c439ae209b6683d4c84c391be9e97b8557c4c5856bb42b0246fa211"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4918,
+          "sha256": "16f7403d3f37b26b0e6c6ed0b4b5d8391ba8a488df2d4335048f40b5463b6aae"
+        },
+        {
+          "path": "references/drizzle.md",
+          "size": 967,
+          "sha256": "a3a27aad6536691b4d8ed2c93d28b5e36ca2b1f1407520f44ad034ade2ef7798"
+        },
+        {
+          "path": "references/indexing-pagination.md",
+          "size": 988,
+          "sha256": "282a1b8330bbe5b5c4b2f65cf375658777edb08380cb78d559f2b15d8755cbc1"
+        },
+        {
+          "path": "references/indexing/composite-indexes.md",
+          "size": 594,
+          "sha256": "18800ca89f0dbc25d03860cbbc6700d4aee008365bbdef9434ba2caf1b46f8fb"
+        },
+        {
+          "path": "references/indexing/covering-indexes.md",
+          "size": 503,
+          "sha256": "f8f28317569f135e1c8cb127d7650a5e0c766c6cee60668ef441f0f1a3f273d6"
+        },
+        {
+          "path": "references/indexing/execution-plans.md",
+          "size": 672,
+          "sha256": "7da5c3eb0242d702dd1837b36b9cf46eefbcd5b4df81e87de9db370175c7571b"
+        },
+        {
+          "path": "references/indexing/index-fundamentals.md",
+          "size": 688,
+          "sha256": "73d427350dc9dfb103fc271702a1c07e60463f839c31ccdae6ae632219cb77f5"
+        },
+        {
+          "path": "references/indexing/index-maintenance.md",
+          "size": 606,
+          "sha256": "7db0aa272135325fca907d97b6321097bf94d423a05d606a27ad2146dd6bf9cb"
+        },
+        {
+          "path": "references/indexing/missing-indexes.md",
+          "size": 605,
+          "sha256": "d95519db5bfefa012b52a6efe498b9ad99fa90074174934256ac21ff6542ed51"
+        },
+        {
+          "path": "references/indexing/mysql-indexes.md",
+          "size": 625,
+          "sha256": "d9c3e22b0f39cdebf3e5bdaea0ff1816cf5bfc48f191caaf2ec5d2ac4abf5abd"
+        },
+        {
+          "path": "references/indexing/partial-indexes.md",
+          "size": 691,
+          "sha256": "f84987a5e442dbf7eb5803e3e0d772a9b3fde94b12c33b61ed357b3d523d6b1e"
+        },
+        {
+          "path": "references/indexing/postgresql-indexes.md",
+          "size": 680,
+          "sha256": "55c4e35a677ec523acda121166b35d63256e24c819c550c1c7ddd477668f5274"
+        },
+        {
+          "path": "references/indexing/redundant-indexes.md",
+          "size": 604,
+          "sha256": "d278949c9ce7f1e452dc6c302b66cfea6c8579911e3087848317448cae5bc38c"
+        },
+        {
+          "path": "references/indexing/safe-index-migrations.md",
+          "size": 921,
+          "sha256": "eb00cee0c7f6fb3dd7d1da01655cb856039a112ae79bb913c679d32966eb9f29"
+        },
+        {
+          "path": "references/indexing/sqlite-indexes.md",
+          "size": 581,
+          "sha256": "518c33364e44c0e15a77a396a886f8f5f37ab6b6e7a932ab9ceffbce129eaf55"
+        },
+        {
+          "path": "references/indexing/sqlserver-indexes.md",
+          "size": 569,
+          "sha256": "f87be413fbf5d20791d7112f42b20f907875f8e513c3f9e7c08f7f0991bfee32"
+        },
+        {
+          "path": "references/laravel.md",
+          "size": 887,
+          "sha256": "aac36066a17d67bc7131ea30b072ae6353adcc37a00a701c0408636c519804bf"
+        },
+        {
+          "path": "references/mysql.md",
+          "size": 682,
+          "sha256": "62ce090a57dbff57eda42387891a55fd947ba563ec406c4677add5426462b8b4"
+        },
+        {
+          "path": "references/n-plus-one.md",
+          "size": 1114,
+          "sha256": "6dc08492d01c087becb14f72536c098e81490474a7b26daac68bfd0e38dee227"
+        },
+        {
+          "path": "references/postgresql.md",
+          "size": 839,
+          "sha256": "87523107fa0f88d6d36009bf9d69381f1648af2a76a5213db3b8edb5231b841c"
+        },
+        {
+          "path": "references/prisma.md",
+          "size": 930,
+          "sha256": "4fa42aea9edbc5c90821f2be1ea8439591b2145fd8094c09213ca3d78158ac5b"
+        },
+        {
+          "path": "references/runtime.md",
+          "size": 1038,
+          "sha256": "80f2db06d9fa25f0ee0537cc56af98d74b60f1dc8426252eb3f16147a12acf4c"
+        },
+        {
+          "path": "references/sql.md",
+          "size": 771,
+          "sha256": "03b012882c3d4453cee17d7395cc2f960c23d96f2b9c4b2d9861815c3b58262e"
+        },
+        {
+          "path": "references/validation.md",
+          "size": 1128,
+          "sha256": "226d1a94d741c80393abc2b92900deb7b66ed6dd606c546a1f33d44622d40725"
+        },
+        {
+          "path": "scripts/mysql-index-audit.sql",
+          "size": 770,
+          "sha256": "44f716b50d90362b016cf3bf697e64d86c6c84b38f4aae7a77541e5fcfa6f1f0"
+        },
+        {
+          "path": "scripts/postgresql-index-audit.sql",
+          "size": 703,
+          "sha256": "4a8be6c603a100ca435d4b0b825c3878ddd2ff97445068206b7cb8f25068ae06"
+        },
+        {
+          "path": "scripts/postgresql-index-sizes.sql",
+          "size": 279,
+          "sha256": "5cbb88a43161ff814c380692f3d1675427c61d67071a5e191ef219af55409953"
+        },
+        {
+          "path": "scripts/postgresql-slow-queries.sql",
+          "size": 497,
+          "sha256": "7b26a9885e5bc1e54d9006ef54f5c88078cebc5bf7327fd3ebc4841791a1b9cc"
+        },
+        {
+          "path": "scripts/postgresql-unused-indexes.sql",
+          "size": 591,
+          "sha256": "a8e001833766710964e2c2183f4d320642f0782d8c8679739ae5a711c8502443"
+        }
+      ],
+      "agents": [
+        "claude",
+        "codex"
+      ],
+      "license": null,
+      "author": null,
+      "homepage": "https://github.com/muhammedaslan34/skills-hub/tree/319f9b87743f630ba101645882c0b9c829cca943/skills/database-optimization"
+    },
+    {
+      "id": "frontend-architecture",
+      "name": "Frontend Architecture",
+      "description": "Design, scaffold, audit and incrementally refactor frontend applications using feature-first architecture, Common Closure Principle (CCP), Feature-Sliced Design (FSD), public module APIs, state ownership and component composition. Use for React, Next.js, Vue, Angular, Svelte, frontend folder structure, routing, state management, design systems, performance, accessibility, testing and safe UI refactors.",
+      "category": "Frontend",
+      "tags": [],
+      "version": "1.0.0",
+      "repo": "muhammedaslan34/skills-hub",
+      "path": "skills/frontend-architecture",
+      "commit": "319f9b87743f630ba101645882c0b9c829cca943",
+      "integrity": "sha256-eeba5e39aaf8664738583cac6c5855d6e7e2dd43ffc0ddc5b5744d6e59681eb4",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 3586,
+          "sha256": "4d79b7545d50b76ae5c828e8df7a3a0254165b8cf9a77e890185756fa1688b14"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 6369,
+          "sha256": "74f63d796fe7eb3ed3abd757b570f5ef7e4775fde52a2245e60b2c70ebc7df6a"
+        },
+        {
+          "path": "references/angular.md",
+          "size": 844,
+          "sha256": "c3ccefe88c660b6df3d6c9608c887b4a01a2ea2d5b17dee2aae8b50954e50b39"
+        },
+        {
+          "path": "references/component-design.md",
+          "size": 908,
+          "sha256": "b53686c22a2d9a2351f9c2f3e563e944e448a547e5122fc1f34530c7c9b9510e"
+        },
+        {
+          "path": "references/design-system.md",
+          "size": 864,
+          "sha256": "7171bfb346d4929f5e1bd9da1f775373266a1836cb0baa4c54ec303061a1c61e"
+        },
+        {
+          "path": "references/feature-sliced-design.md",
+          "size": 1998,
+          "sha256": "2fd825a38ee934660aa4436bc747efd34d940a308dff270c425890ada3730e34"
+        },
+        {
+          "path": "references/folder-structures.md",
+          "size": 2136,
+          "sha256": "8a92d093aacb08c114dfd63a633d16821dc8fe532335020cf5d6a2eaed1c48d6"
+        },
+        {
+          "path": "references/nextjs.md",
+          "size": 1027,
+          "sha256": "33e0abd8fc9d3189facc5955055425eb71fdb0a98bb7a89f807df1eabc893d30"
+        },
+        {
+          "path": "references/performance.md",
+          "size": 1133,
+          "sha256": "39542173b334cbce54a1b63c738f00c9fb758b7ad8f4c853af422dc89e1ec0d4"
+        },
+        {
+          "path": "references/react.md",
+          "size": 909,
+          "sha256": "7d77723751d01c41b69d039a7b8c638187c8c1e936e68fbc1d68570ad7795df1"
+        },
+        {
+          "path": "references/security.md",
+          "size": 1198,
+          "sha256": "9051e1c261d2e202e163190d6e71958ebea3fb84ebc84498cd52c85d480286ce"
+        },
+        {
+          "path": "references/state-management.md",
+          "size": 1211,
+          "sha256": "db1290038fe82ea85df2aba12f7bc187d323d2f0c1346f5c99136d753211ef3c"
+        },
+        {
+          "path": "references/svelte.md",
+          "size": 656,
+          "sha256": "31659658d55aad63922776f4b6a98f1913c88c7fc175940f1213298a2734e8a1"
+        },
+        {
+          "path": "references/testing.md",
+          "size": 1414,
+          "sha256": "2c3d55d775048f1522a8b9cef5ccec98f6400f8f1bad2ccb62b791f9f0a35d17"
+        },
+        {
+          "path": "references/vue.md",
+          "size": 674,
+          "sha256": "afea860899722982cfe588ed8af15d4b450edc17331edbd894c508b8ea1f0fad"
+        }
+      ],
+      "agents": [
+        "claude",
+        "codex"
+      ],
+      "license": null,
+      "author": null,
+      "homepage": "https://github.com/muhammedaslan34/skills-hub/tree/319f9b87743f630ba101645882c0b9c829cca943/skills/frontend-architecture"
+    }
+  ],
+  "collections": [
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "description": "Clean Architecture and frontend architecture skills.",
+      "skills": [
+        "clean-architecture",
+        "frontend-architecture"
+      ]
+    },
+    {
+      "id": "engineering-essentials",
+      "name": "Engineering essentials",
+      "description": "Every skill in the hub.",
+      "skills": [
+        "clean-architecture",
+        "database-optimization",
+        "frontend-architecture"
+      ]
+    }
+  ]
+}
