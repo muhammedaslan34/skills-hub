@@ -7,6 +7,7 @@ Reusable engineering skills for AI coding agents — one repository, multiple sk
 | Skill | Capabilities | Status |
 | --- | --- | --- |
 | [Database Optimization](skills/database-optimization/) | N+1 prevention, query tuning, index audits, execution plans, pagination, transactions and caching | Available |
+| [Clean Architecture](skills/clean-architecture/) | Feature-first CCP, SOLID, modular monoliths, module boundaries, microservice readiness and safe refactoring | Available |
 
 ## Quick start
 
@@ -21,18 +22,21 @@ cd skills-hub
 ```bash
 mkdir -p ~/.agents/skills
 cp -r skills/database-optimization ~/.agents/skills/
+cp -r skills/clean-architecture ~/.agents/skills/
 ```
 
 **Claude Code (user-level):**
 ```bash
 mkdir -p ~/.claude/skills
 cp -r skills/database-optimization ~/.claude/skills/
+cp -r skills/clean-architecture ~/.claude/skills/
 ```
 
 **Windows PowerShell (Codex):**
 ```powershell
 New-Item -ItemType Directory -Force "$HOME/.agents/skills" | Out-Null
 Copy-Item -Recurse -Force ./skills/database-optimization "$HOME/.agents/skills/"
+Copy-Item -Recurse -Force ./skills/clean-architecture "$HOME/.agents/skills/"
 ```
 
 For Claude Code on Windows, substitute `$HOME/.claude/skills`. Confirm discovery paths for your installed agent/version. For other agents, use their supported skill location or explicitly reference SKILL.md. Reload the agent if required.
@@ -46,6 +50,10 @@ Ask your agent:
 Or add to AGENTS.md / CLAUDE.md:
 
 > Consult database-optimization whenever creating or reviewing database-backed code. Preserve semantics, authorization and tenant isolation. Validate performance with evidence.
+
+Use the architecture skill alongside database optimization:
+
+> Use clean-architecture to design a modular monolith or audit existing module boundaries. Preserve behavior, transaction guarantees and security; consult database-optimization for persistence changes.
 
 ## Design principles
 
@@ -66,6 +74,10 @@ skills-hub/
       references/
         indexing/
       scripts/
+    clean-architecture/
+      SKILL.md
+      README.md
+      references/
 ```
 
 ## Contributing a skill
