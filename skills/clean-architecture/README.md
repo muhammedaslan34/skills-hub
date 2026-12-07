@@ -35,6 +35,14 @@ For Claude Code substitute "$HOME/.claude/skills". Verify discovery paths for th
 - Use clean-architecture to audit this repository for CCP violations and circular dependencies. Report file-level evidence and a migration plan before editing.
 - Refactor this module using clean-architecture; preserve API behavior, database transactions and permissions. Use database-optimization for persistence changes.
 
+## Frontend and full-stack usage
+
+For frontend-only tasks, install and use [frontend-architecture](../frontend-architecture/). For full-stack tasks:
+
+> Use clean-architecture for business and backend boundaries, frontend-architecture for feature-first UI, and database-optimization for persistence. Preserve existing behavior and validate the complete user journey.
+
+Clean Architecture and CCP apply to both backend and frontend, but the frontend does not need to mirror backend layers. Use FSD or simpler feature-first structures when appropriate.
+
 ## References
 - [Monoliths and microservices](references/monolith-and-microservices.md)
 - [Folder structures and framework examples](references/folder-structures.md)

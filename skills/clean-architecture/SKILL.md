@@ -63,6 +63,12 @@ src/
 
 Each feature owns its relevant models, services, controllers, use cases, repositories, validation, events and tests, but only create what is needed.
 
+## Frontend integration
+- Apply CCP to frontend features too: colocate UI, hooks, state, API calls, validation and tests.
+- Do not force backend domain/application/infrastructure layers onto every UI feature. For complex frontends, consider Feature-Sliced Design or a documented feature-first adaptation.
+- Preserve framework-required route structure, accessibility and rendering boundaries; keep authoritative business rules and authorization on the server.
+- Consult the sibling frontend-architecture skill when available for FSD, state ownership, React, Next.js, Vue, Angular, Svelte, design systems, performance and safe UI migration.
+
 ## Existing projects: mandatory guardrails
 - Same inputs, outputs and side effects; preserve business rules, error semantics, API contracts, financial precision, permissions, audit, tenant isolation, offline compatibility and transaction guarantees.
 - Establish characterization and regression tests before moving critical rules. Separate behavioral fixes from structural changes.
